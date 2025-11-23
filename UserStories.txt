@@ -1,0 +1,48 @@
+Feature name: Story Group.
+Feature purpose: allows users to create different groups of followers for sharing stories with predefined sets of people (e.g., Best Friends, Coworkers, Family).
+
+
+User Story 1: Create a Story Group.
+As a user, I want to create a Story Group of selected followers so that I can easily share stories with certain followers.
+
+Acceptance Criteria:
+1- Given that the user is creating a new Story Group, when they enter a group name, then the system must save that name with the group.
+2- Given that the user wants to add people, when they search for followers by username, then matching followers must appear for selection.
+3- Given that the user has selected followers, when they tap “Save,” then the group must be created and stored in their Story Groups list.
+
+
+User Story 2: Edit a Story Group.
+As a user, I want to modify an existing Story Group So that I can keep the group updated over time.
+
+Acceptance Criteria:
+1- Given that the user wants to modify group members, when the user adds or removes members, then the group must get updated immediately.
+2- Given that the user wants to modify group settings, when they rename or delete it, then those changes must be reflected in their Story Groups list.
+3- Given that the user is editing a Story Group, when they attempt to save changes with an empty member list, then the system must display an error message preventing
+the group from being saved until at least one member is included.
+
+
+User Story 3: Share a Story.
+As a user, I want to select a Story Group when posting a story so that I can limit visibility in one tap.
+
+Acceptance Criteria:
+1- Given that the user is on the Story sharing screen, when they tap on the audience selector, then the list of Story Groups must appear as share options.
+2- Given that the user has selected one or more Story Groups, when they post the Story, then only followers in those groups must be able to view it.
+3- Given that the story has been successfully posted, when the user views their story insights, then only group-approved viewers must appear.
+
+
+User Story 4: Privacy and Visibility Controls
+As a follower, I want clarity about why I can view certain stories so that I understand the context of being included in a group.
+
+Acceptance Criteria:
+1- Given that a story is shared via Story Group, when a follower views it, then they must see the name of the group they were included in alongside a green icon at the top of the screen.
+2- Given that a user adds or removes a follower from a Story Group, when the change is saved, then the follower must not receive any notifications about this.
+3- Given that a story is shared to a Story Group, when the user adjusts the Story’s reply settings, then they can choose if followers are allowed to reply to that Story.
+
+
+User Story 5: Manage Suggested Groups
+As a user, I want Instagram to suggest potential Story Groups so that I can create groups faster based on my interactions.
+
+Acceptance Criteria:
+1- Given that the system detects strong interaction patterns, when the user opens the Story Groups section, then suggested groups must appear with an option to approve or reject them.
+2- Given a suggested group is presented, when the user approves it, then the group must be created automatically with the suggested members.
+3- Given that the user does not want suggestions, when they disable suggestions, then Instagram must stop showing new group recommendations.
